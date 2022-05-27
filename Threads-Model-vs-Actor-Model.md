@@ -9,7 +9,7 @@
 ### Manejo y Utilizacion de Threads Model y Actor Model en java
 ### > Definicion de Threads Model
 
-Tenemos que un thread dentro de un programa es el único control de flujo. Las Threads también son denominadas procesos livianos (lightweight process) o tambien como "Contexto de ejecucion" ya que, cada uno de los thread debe contar con recursos propios. No obstante, en un programa toda thread tiende a compartir muchos recursos,como por ejemplo los archivos abiertos y el espacio en memoria. 
+Tenemos que un thread dentro de un programa es el único control de flujo. Las Threads también se los denomina como procesos livianos (lightweight process) o tambien como "Contexto de ejecucion" ya que, cada uno de los thread debe contar con recursos propios. No obstante, en un programa toda thread tiende a compartir muchos recursos,como por ejemplo los archivos abiertos y el espacio en memoria. 
 
 Para Java en la clase Thread se encuentran encapsulados los hilos.Para la creacion de los hilos existen dos maneras de realizarlo: la primera es crear una clase que implemente la interfaz Runnable que nos obliga a definir el método run(), y la segunda seria heredar de Thread redefiniendo el método run().
 
